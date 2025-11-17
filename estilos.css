@@ -1,0 +1,225 @@
+
+/* Estilos */
+body {
+    font-family: Arial, sans-serif; /* Fuente principal del sitio */
+    margin: 0; /* Quita el margen por defecto del navegador */
+    background-color: #f4f4f4; 
+}
+
+/* Contenedor principal para centrar contenido */
+main {
+    max-width: 1200px;
+    margin: 20px auto; /* Centra el contenido */
+    padding: 20px; /* Espacio interno */
+    background-color: white; 
+}
+
+h1, h2, h3 {
+    color: #333; 
+}
+
+/* Estilos del header (nav)*/
+header {
+    background-color: #333; 
+    color: white; 
+    padding: 20px; /* Espacio interno */
+    display: flex; /* Activa Flexbox para alinear logo y nav */
+    justify-content: space-between; /* Espacio entre logo y nav */
+    align-items: center; /* Centra verticalmente los items */
+}
+
+header h1 {
+    margin: 0;
+    color: white;
+}
+
+header nav ul {
+    margin: 0;
+    padding: 0;
+    list-style: none; /* Quita los puntos de la lista */
+    display: flex; /* Pone los enlaces en horizontal */
+}
+
+header nav li {
+    margin-left: 20px; 
+}
+
+header nav a {
+    color: white;
+    text-decoration: none; 
+    font-weight: bold;
+    font-size: 1.1em;
+}
+
+header nav a:hover {
+    color: orange; /* Color amarillo al pasar el mouse */
+}
+
+/* Estilos del footer */
+footer {
+    background-color: #333; 
+    color: gray; 
+    text-align: center;
+    padding: 20px;
+    margin-top: 30px;
+}
+
+footer p {
+    margin: 5px 0; 
+}
+
+/* Estilos página inicio */
+
+/* Banner principal de la página de inicio */
+.hero-banner {
+    width: 100%; 
+    margin-bottom: 30px;
+}
+
+.hero-banner img {
+    width: 100%;
+    height: auto;
+    display: block;
+    border-radius: 8px; /* Bordes redondeados */
+}
+
+/* Sección de bienvenida con la foto del ambiente */
+
+.bienvenida img {
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+    margin-top: 20px;
+}
+
+/* Sección de platillos destacados en la página de inicio */
+.destacados {
+    text-align: center;
+    margin-top: 40px;
+    padding-top: 30px;
+    border-top: 2px solid antiquewhite; /* Una línea sutil de separación */
+}
+
+.destacados h2 {
+    font-size: 1.8em;
+    margin-bottom: 30px;
+}
+
+.destacados-container {
+    display: flex; 
+    justify-content: space-around;
+    flex-wrap: wrap; 
+}
+
+.destacado-item {
+    width: 300px; 
+    margin: 10px;
+}
+
+.destacado-item img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover; /* Evita que la imagen se deforme */
+    border-radius: 8px;
+    box-shadow: 0 2px 5px black; 
+}
+
+.destacado-item h3 {
+    margin-top: 10px;
+    color: #333;
+    font-size: 1.3em;
+}
+
+/* Estilos página menú*/
+
+/* Contenedor para las tarjetas de platillos */
+.menu-container {
+    display: grid; /* Usamos CSS Grid */
+    /* Crea columnas responsivas que se ajustan automáticamente
+       Cada tarjeta tendrá mínimo 300px y máximo 1 fracción (1fr) */
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 20px; /* Espacio entre tarjetas */
+}
+
+/* Estilo de cada tarjeta de platillo */
+.menu-item {
+    background-color: #f9f9f9;
+    border: 1px solid #ddd; 
+    border-radius: 8px; 
+    overflow: hidden;
+    box-shadow: 0 2px 5px black; 
+}
+
+.menu-item img {
+    width: 100%; 
+    height: 200px; 
+    object-fit: cover; 
+}
+
+.menu-item h3 {
+    padding: 0 15px;
+    color: red;
+}
+
+.menu-item .descripcion {
+    padding: 0 15px;
+    font-style: italic;
+    color: #555;
+}
+
+.menu-item .tamaños {
+    padding: 0 15px;
+    font-size: 0.9em;
+    color: #777;
+}
+
+.menu-item .precio {
+    padding: 10px 15px;
+    font-weight: bold;
+    font-size: 1.2em;
+    color: #333;
+    background-color: antiquewhite; 
+    margin-top: 10px;
+}
+
+/* Estilos página galeria */
+.galeria-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 10px; 
+}
+
+.galeria-container img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 5px;
+    box-shadow: 0 2px 5px black;
+}
+
+/* Estilos página promos*/
+.promo-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: 20px;
+}
+
+.promo-item {
+    background-color: floralwhite; 
+    border: 2px dashed orange; 
+    border-radius: 8px;
+    padding: 20px;
+    text-align: center;
+}
+
+.promo-item img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 5px;
+}
+
+.promo-item .validez {
+    font-size: 0.9em;
+    color: #777;
+    margin-top: 15px;
+}
